@@ -1,9 +1,7 @@
-# Welcome to the ConstrainCSharp wiki!
-
-## What is ConstrainCSharp?
+# What is ConstrainCSharp?
 This library contains some C# Attributes, such as `OnlyOneAssignmentStatement`, which you can use to limit C# private fields to only one assignment statement.
 
-## Why use it?  
+# Why use it?  
 <!--当公司里一个C#项目，需要转手多人，而仅仅使用常规C#语法转达的意思可能还不够清晰时。此时你能使用其提供的特性表达更加清晰的意思并限制其他人的不合理操作。就像下面这样-->
 When a C# project in the company needs to change hands among many people, the meaning conveyed by just using regular C# syntax may not be clear enough. At this time, you can use the `OnlyOneAssignmentStatement` Attribute it provides to express clearer meaning and limit other people's unreasonable operations. Like below：
 ```
